@@ -6,6 +6,7 @@ About Me
 - Learning Data Structures and Algorithms.
 - Building projects using Python and Generative AI.
 - Interested in backend development, LLMs and AI systems.
+  
 Technical Skills
 Python
 C
