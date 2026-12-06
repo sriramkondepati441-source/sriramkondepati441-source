@@ -1,32 +1,32 @@
-Hi, I'm Sriram 👋
-Computer Science Student | Aspiring Software Engineer | AI & GenAI Enthusiast
 
-About Me
-- Computer Science undergraduate.
-- Learning Data Structures and Algorithms.
-- Building projects using Python and Generative AI.
-- Interested in backend development, LLMs and AI systems.
-  
-Technical Skills
-Python
-C
-C++
-SQL
-Git
-GitHub
-Streamlit
-LLMs
-REST APIs
 
-Featured Projects
-- AI Job Recommendation System
-- Resume vs Job Description Analyzer
-- Stock Market Price Movement Visualizer
-Current Learning
-- Data Structures and Algorithms
-- Git and GitHub
-- Backend Development
-- RAG and Embeddings
-  
-Connect
-- LinkedIn:https://www.linkedin.com/in/sriramkondepati/
+# Hi, I'm Sriram Kondepati 👋
+
+### B.Tech CSE (AI & ML) Student | Aspiring AI Engineer & Software Developer
+
+I'm passionate about building practical technology solutions and exploring Artificial Intelligence, Generative AI, and software development.
+
+## 🚀 About Me
+- 🎓 B.Tech CSE (AI & ML) student at Kalasalingam University.
+- 🤖 Interested in Artificial Intelligence and Generative AI.
+- 💻 Exploring Python and software development.
+- 🧠 Learning about Large Language Models (LLMs).
+- 🚀 Building AI-powered applications.
+
+## 🛠️ Technical Interests
+- Python
+- Artificial Intelligence
+- Machine Learning
+- Generative AI
+- Large Language Models
+- Software Engineering
+
+## 📌 Featured Project
+### AI Career Match Agent
+An AI-powered project focused on career matching.
+
+<!-- Add your actual project repository link here -->
+
+## 🌐 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/sriramkondepati
+
